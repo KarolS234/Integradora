@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class Inventario {
     static Scanner sc = new Scanner(System.in);
-    static Producto[] productos = new Producto[50];
+    static Producto[] productos = new Producto[100];
     static int cantidadActual = 0;
 
     public static void main(String[] args) {
